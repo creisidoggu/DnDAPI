@@ -11,6 +11,8 @@ El notebook `analisis_monsters.ipynb` procesa y explora los datos de monstruos e
 - Generan estadísticas descriptivas sobre las características de los monstruos.
 - Preparan los datos para que sean legibles, coherentes y listos para su uso en una API.
 
+> Nota: el notebook aún no está terminado. Quedan datos por extraer y están pendientes decisiones sobre cómo tratar los elementos que no se pueden obtener directamente del JSON.
+
 ## Objetivo del repositorio
 
 El objetivo principal es realizar el mayor análisis posible de los datos de D&D disponibles en el repositorio original. A partir de ese análisis se busca:
