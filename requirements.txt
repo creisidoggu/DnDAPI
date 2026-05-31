@@ -1,0 +1,17 @@
+# ─────────────────────────────────────────────
+# D&D Data Analysis – requirements.txt
+# Python 3.12+
+# ─────────────────────────────────────────────
+
+# Manipulación y análisis de datos
+pandas==3.0.2
+
+# Cálculo numérico y normalización
+numpy==2.4.4
+
+# Normalización estadística (MinMaxScaler, StandardScaler)
+scikit-learn==1.8.0
+
+# Visualización de distribuciones y outliers (opcional)
+matplotlib>=3.9.0
+seaborn>=0.13.0
